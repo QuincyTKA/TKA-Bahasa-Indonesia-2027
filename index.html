@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>TKA Bahasa Indonesia SMP 2027 — Panduan Materi & 30 Soal | QuincyTKA</title>
+  <style>
+    :root {
+      --bg: #0f1218;
+      --card: #171c26;
+      --card-2: #12161f;
+      --text: #eef2f7;
+      --muted: #9aa7b8;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --bad: #ef4444;
+      --warn: #f59e0b;
+      --border: #2a3344;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 20px 14px 72px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .hero, .card, .materi-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 0 0 8px; font-size: 19px; }
+    .muted { color: var(--muted); font-size: 14px; margin: 0; }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tab, .chip, .btn-ghost, .btn-mini, .opt {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      font-family: inherit;
+    }
+    .tab, .chip, .btn-ghost, .btn-mini {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-size: 13px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .tab.active, .chip.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: #bae6fd;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .stat {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .stat .k { font-size: 12px; color: var(--muted); }
+    .stat .v { font-size: 20px; font-weight: 800; margin-top: 2px; }
+
+    .playbook {
+      background: rgba(56, 189, 248, 0.07);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0 16px;
+    }
+    .playbook h3 { margin: 0 0 6px; font-size: 15px; color: #7dd3fc; }
+    .playbook ol { margin: 6px 0 0; padding-left: 20px; font-size: 14px; }
+    .playbook li { margin-bottom: 4px; }
+
+    .materi-stack { display: grid; gap: 14px; }
+    .m-block {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .m-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .m-head h3 { margin: 0; font-size: 17px; color: var(--accent); }
+    .m-body { font-size: 14.5px; color: var(--text); }
+    .m-body p { margin: 0 0 10px; }
+    .m-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin: 10px 0 12px;
+    }
+    .m-sub {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 13.5px;
+    }
+    .m-sub b { color: #e2e8f0; display: block; margin-bottom: 5px; }
+    .m-sub ul { margin: 0; padding-left: 18px; color: var(--muted); }
+    .m-sub li { margin-bottom: 4px; }
+    .trap {
+      border-left: 3px solid var(--warn);
+      background: rgba(245, 158, 11, 0.08);
+      padding: 10px 12px;
+      border-radius: 0 10px 10px 0;
+      font-size: 13.5px;
+      color: #fde68a;
+      margin-bottom: 10px;
+    }
+    .example-box {
+      background: #0c1017;
+      border: 1px solid #253044;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 14px;
+    }
+    .example-box .ex-q { font-weight: 700; color: #f8fafc; margin-bottom: 8px; }
+    .example-box ol { margin: 6px 0 8px; padding-left: 20px; color: var(--muted); }
+    .example-box li { margin-bottom: 4px; }
+    .example-box .ex-ans { color: #86efac; font-weight: 700; font-size: 13.5px; }
+    .ex-toggle.hidden { display: none; }
+
+    .q-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .topic-tag {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+    }
+    .q-title { font-weight: 650; margin: 0 0 12px; font-size: 15.5px; }
+    .opts { display: grid; gap: 8px; }
+    .opt {
+      display: flex;
+      width: 100%;
+      text-align: left;
+      color: var(--text);
+      gap: 10px;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      cursor: pointer;
+      font-size: 14.5px;
+      line-height: 1.45;
+    }
+    .opt:hover { border-color: var(--accent); }
+    .opt.picked-ok { border-color: var(--ok); background: rgba(34, 197, 94, 0.12); color: #dcfce7; }
+    .opt.picked-bad { border-color: var(--bad); background: rgba(239, 68, 68, 0.12); color: #fee2e2; }
+    .explain {
+      margin-top: 12px;
+      padding: 13px 15px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 14px;
+      display: none;
+    }
+    .explain.show { display: block; }
+    .explain .head { margin-bottom: 8px; }
+    .explain ol { margin: 6px 0 8px; padding-left: 20px; color: var(--text); }
+    .explain li { margin-bottom: 4px; }
+    .explain .materi-note {
+      margin-top: 8px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      background: rgba(245, 158, 11, 0.09);
+      border-left: 3px solid var(--warn);
+      color: #fde68a;
+      font-size: 13px;
+    }
+    .ok { color: var(--ok); font-weight: 700; }
+    .bad { color: var(--bad); font-weight: 700; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .wa-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--ok);
+      color: #07130b;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="accessGate" class="card" style="max-width:520px;margin:40px auto;">
+      <div class="badge">AKSES PEMBELI • B. INDO</div>
+      <h2 style="margin:0 0 6px;">Masukkan Kode Akses TKA Bahasa Indonesia</h2>
+      <p class="muted">Pakai kode unik yang dikirim setelah konfirmasi pembayaran. Kendala akses: WA 0859-2036-2295.</p>
+      <div style="display:flex;gap:8px;margin-top:14px;">
+        <input id="codeInput" type="text" placeholder="Contoh: BIND-7K4M9P" autocomplete="off"
+          style="flex:1;padding:11px 12px;border-radius:10px;border:1px solid var(--border);background:var(--card-2);color:var(--text);font-size:15px;text-transform:uppercase;" />
+        <button id="unlockBtn" class="tab active" type="button">Masuk</button>
+      </div>
+      <p id="gateErr" class="bad" style="margin:8px 0 0;font-size:13px;display:none;"></p>
+    </div>
+
+    <div class="hero" style="display:none;">
+      <div class="badge">TKA BAHASA INDONESIA SMP 2027 • PANDUAN MENDALAM + 30 SOAL</div>
+      <h1>Belajar Materi & Try-Out TKA Bahasa Indonesia SMP</h1>
+      <p class="muted">Bedah teks informasi, sastra, kebahasaan, dan penyuntingan beserta 30 soal dengan pembahasan berurut saat salah.</p>
+
+      <div class="stats">
+        <div class="stat"><div class="k">Terjawab</div><div class="v" id="statAnswered">0 / 30</div></div>
+        <div class="stat"><div class="k">Benar</div><div class="v" id="statCorrect">0</div></div>
+        <div class="stat"><div class="k">Skor Sementara</div><div class="v" id="statScore">0%</div></div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-view="all" type="button">Materi + 30 Soal</button>
+        <button class="tab" data-view="materi" type="button">Fokus Materi</button>
+        <button class="tab" data-view="soal" type="button">Fokus 30 Soal</button>
+        <button class="btn-ghost" id="resetBtn" type="button">Reset Progres</button>
+      </div>
+    </div>
+
+    <section id="materiSection" class="materi-box" style="display:none;">
+      <div class="m-head">
+        <div>
+          <h2>Bedah Materi TKA Bahasa Indonesia SMP</h2>
+          <p class="muted">Di TKA literasi, soal menguji ketelitian membaca bukti teks, membedakan fakta vs opini, serta ketepatan ejaan dan struktur.</p>
+        </div>
+        <button class="btn-mini" id="toggleAllExBtn" type="button">Sembunyikan/Buka Contoh</button>
+      </div>
+
+      <div class="playbook">
+        <h3>Aturan Main 4 Langkah Pas Ketemu Soal Literasi</h3>
+        <ol>
+          <li><b>Baca pertanyaannya dulu:</b> pastikan kamu mencari ide pokok, simpulan, makna kata, majas, atau kesalahan EYD.</li>
+          <li><b>Kunci bukti di paragraf:</b> jangan pakai asumsi luar teks kalau soal meminta simpulan berdasarkan bacaan.</li>
+          <li><b>Saring opsi pengecoh:</b> eliminasi pilihan yang terlalu sempit, terlalu melebar, atau menyimpang dari nada teks.</li>
+          <li><b>Cek konteks kalimat:</b> untuk kata berimbuhan/konjungsi, baca satu kalimat sebelum dan sesudahnya.</li>
+        </ol>
+      </div>
+
+      <div class="materi-stack">
+        <div class="m-block">
+          <div class="m-head">
+            <h3>1. Membaca & Memahami Teks Informasi</h3>
+            <span class="topic-tag">Ide pokok, simpulan & fakta/opini</span>
+          </div>
+          <div class="m-body">
+            <p>Teks informasi (artikel, laporan, berita, eksplanasi) menuntut kemampuan merangkum inti gagasan tanpa terseret detail contoh yang terlalu teknis.</p>
+            <div class="m-cols">
+              <div class="m-sub">
+                <b>Langkah analisis</b>
+                <ul>
+                  <li>Bedakan kalimat utama (cakupan luas) dan kalimat penjelas (rincian/contoh).</li>
+                  <li>Simpulan menggabungkan gagasan utama + hasil/dampak yang logis.</li>
+                  <li>Fakta bisa diverifikasi; opini memuat penilaian, prediksi, atau saran.</li>
+                </ul>
+              </div>
+              <div class="m-sub">
+                <b>Pola soal sering keluar</b>
+                <ul>
+                  <li>Gagasan utama paragraf deduktif/induktif.</li>
+                  <li>Hubungan sebab-akibat antarkalimat.</li>
+                  <li>Sikap/tujuan penulis teks.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="trap"><b>Jebakan umum:</b> Menganggap kalimat pertama selalu ide pokok, padahal pada paragraf induktif ide pokoknya ada di akhir.</div>
+            <div class="example-box ex-toggle">
+              <div class="ex-q">Contoh Soal: "Sampah plastik di sungai menyumbat saluran air. Akibatnya, saat hujan deras genangan cepat muncul di permukiman." Hubungan antarkalimatnya adalah...</div>
+              <ol>
+                <li>Kalimat pertama menyatakan penyebab (penyumbatan).</li>
+                <li>Kalimat kedua memakai penanda "Akibatnya" yang menunjukkan dampak.</li>
+              </ol>
+              <div class="ex-ans">Jawaban: Hubungan sebab-akibat.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m-block">
+          <div class="m-head">
+            <h3>2. Membaca & Apresiasi Teks Sastra</h3>
+            <span class="topic-tag">Amanat, konflik & majas</span>
+          </div>
+          <div class="m-body">
+            <p>Pada cerpen, fabel, atau puisi, makna sering disampaikan secara tidak langsung melalui tindakan tokoh, latar, dan gaya bahasa.</p>
+            <div class="m-cols">
+              <div class="m-sub">
+                <b>Langkah analisis</b>
+                <ul>
+                  <li>Watak tokoh paling kuat terlihat dari keputusan saat tertekan, bukan sekadar label sifat.</li>
+                  <li>Amanat dirumuskan sebagai nilai positif yang dapat diterapkan pembaca.</li>
+                  <li>Kenali majas: metafora (perbandingan langsung), personifikasi (benda berperilaku manusia), hiperbola (berlebihan).</li>
+                </ul>
+              </div>
+              <div class="m-sub">
+                <b>Pola soal sering keluar</b>
+                <ul>
+                  <li>Makna kias / ungkapan dalam konteks cerita.</li>
+                  <li>Sudut pandang penceritaan (orang pertama/ketiga).</li>
+                  <li>Pemicu konflik dan penyelesaian.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="trap"><b>Jebakan umum:</b> Menulis amanat dalam bentuk larangan/perintah yang terlalu spesifik pada nama tokoh, alih-alih nilai umum.</div>
+            <div class="example-box ex-toggle">
+              <div class="ex-q">Contoh Soal: "Angin malam berbisik lirih di sela jendela." Majas yang digunakan adalah...</div>
+              <ol>
+                <li>Angin (benda mati) diberi sifat manusia ("berbisik").</li>
+              </ol>
+              <div class="ex-ans">Jawaban: Personifikasi.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m-block">
+          <div class="m-head">
+            <h3>3. Kebahasaan, EYD & Penyuntingan</h3>
+            <span class="topic-tag">Kata baku, imbuhan & tanda baca</span>
+          </div>
+          <div class="m-body">
+            <p>Bagian ini menguji ketelitian teknis: kata baku, makna denotasi/konotasi, konjungsi antarkalimat, serta penggunaan tanda koma, titik koma, dan huruf kapital.</p>
+            <div class="m-cols">
+              <div class="m-sub">
+                <b>Langkah analisis</b>
+                <ul>
+                  <li>Cek konjungsi: <i>sedangkan/namun</i> (pertentangan), <i>oleh karena itu</i> (akibat), <i>selain itu</i> (penambahan).</li>
+                  <li>Perhatikan peluluhan bunyi pada imbuhan <i>meN-</i> (misal memukau, menyapu).</li>
+                  <li>Koma dipakai sebelum konjungsi pertentangan (<i>tetapi, melainkan</i>) dan setelah keterangan di awal kalimat.</li>
+                </ul>
+              </div>
+              <div class="m-sub">
+                <b>Pola soal sering keluar</b>
+                <ul>
+                  <li>Perbaikan kalimat tidak efektif / pleonasme (misal "saling kunjung-mengunjungi").</li>
+                  <li>Penulisan kata serapan dan istilah baku.</li>
+                  <li>Penggunaan tanda baca pada kalimat majemuk.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="trap"><b>Jebakan umum:</b> Memakai "di mana" sebagai kata hubung (seperti terjemahan <i>where</i>) dalam kalimat baku bahasa Indonesia.</div>
+            <div class="example-box ex-toggle">
+              <div class="ex-q">Contoh Soal: Manakah yang efektif: "Para siswa-siswi saling bersalaman" atau "Siswa saling bersalaman"?</div>
+              <ol>
+                <li>"Para" dan reduplikasi "siswa-siswi" sama-sama menyatakan jamak (mubazir).</li>
+                <li>"Saling" dan "bersalaman" juga berulang makna.</li>
+              </ol>
+              <div class="ex-ans">Jawaban: "Siswa saling bersalaman" (lebih ringkas & efektif).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="soalSection" style="display:none;">
+      <div class="card">
+        <div class="toolbar">
+          <div>
+            <h2 style="margin:0;">30 Soal Latihan TKA</h2>
+            <p class="muted" id="filterInfo">Menampilkan 30 soal</p>
+          </div>
+          <div class="chips" id="chips">
+            <button class="chip active" data-topic="ALL" type="button">Semua</button>
+            <button class="chip" data-topic="Teks Informasi" type="button">Teks Informasi</button>
+            <button class="chip" data-topic="Teks Sastra" type="button">Teks Sastra</button>
+            <button class="chip" data-topic="Kebahasaan" type="button">Kebahasaan</button>
+          </div>
+        </div>
+      </div>
+      <div id="quizList"></div>
+    </section>
+
+    <div class="card" style="display:none;">
+      <div class="badge" style="background: rgba(34,197,94,0.18); color:#86efac;">KONSULTASI & PAKET TAMBAHAN</div>
+      <h2 style="margin:0 0 6px;">Butuh pembahasan step-by-step atau paket mapel lain?</h2>
+      <p class="muted">Chat langsung ke WhatsApp pembuat try-out untuk request kisi-kisi, kunci jawaban cetak, atau mapel tambahan.</p>
+      <a class="wa-btn" id="waLink" href="#" target="_blank" rel="noopener">Chat WA (0859-2036-2295)</a>
+    </div>
+  </div>
+
+  <script>
+    const WA_NUMBER = "6285920362295";
+    const STORAGE_KEY = "quincytka_tka_bind_2027_full30_v1";
+    const AUTH_KEY = "quincytka_bind_auth_v1";
+
+    // 50 kode unik Bahasa Indonesia (prefix BIND-)
+    const VALID_CODES = new Set([
+      "BIND-7K4M9P", "BIND-2X8R5V", "BIND-9Q3L6N", "BIND-4W7T2C", "BIND-8H5Y3K",
+      "BIND-6P9D4M", "BIND-3Z7F8R", "BIND-5N2J6W", "BIND-8C4Q9T", "BIND-7V3K5L",
+      "BIND-9M6R2Y", "BIND-4L8P7D", "BIND-6T3W5N", "BIND-2R9K4F", "BIND-5Y7C8M",
+      "BIND-8D2V6P", "BIND-3Q5L9T", "BIND-7F4N2K", "BIND-9W6J8R", "BIND-4K3Y5C",
+      "BIND-6P8M7V", "BIND-2T5R9L", "BIND-8N4W6D", "BIND-5C7K3Q", "BIND-9L2F8Y",
+      "BIND-3V6P4M", "BIND-7R9T5N", "BIND-4Y2K8W", "BIND-6Q5C3L", "BIND-8M7D9R",
+      "BIND-2F4V6K", "BIND-5W9L3P", "BIND-7T6Y8C", "BIND-9K3N5M", "BIND-4P8R2V",
+      "BIND-6C5W7T", "BIND-3L9D4Y", "BIND-8Y2Q6N", "BIND-5R7K9F", "BIND-2M4P8L",
+      "BIND-7N6C3W", "BIND-9T8V5K", "BIND-4F2Y6R", "BIND-6K9L7D", "BIND-3W5M2P",
+      "BIND-8Q4T9C", "BIND-5V7N6Y", "BIND-2L3K8R", "BIND-7D9W4M", "BIND-6Y5P2T"
+    ]);
+
+    const QUESTIONS = [
+      { id: 1, topic: "Teks Informasi", q: "Perhatikan kalimat: 'Literasi digital membantu pelajar memilah informasi valid sebelum membagikannya.' Gagasan utama kalimat tersebut adalah...", opts: ["Manfaat literasi digital bagi pelajar", "Cara membagikan informasi di media sosial", "Bahaya berita palsu di internet", "Syarat menjadi kreator konten"], ans: 0, steps: ["Identifikasi subjek utama: literasi digital.", "Tangkap inti predikat/dampak: membantu pelajar memilah informasi valid.", "Cocokkan dengan opsi yang merangkum inti tanpa menambah klaim baru."], materi: "Gagasan utama merangkum inti pernyataan, bukan rincian contoh." },
+      { id: 2, topic: "Teks Informasi", q: "Pernyataan manakah yang termasuk fakta?", opts: ["Kegiatan membaca buku jauh lebih seru daripada menonton film.", "Perpustakaan kota Bandung memiliki koleksi buku cetak dan digital.", "Siswa yang rajin membaca pasti selalu juara kelas.", "Novel fantasi adalah bacaan terbaik untuk remaja."], ans: 1, steps: ["Cek keterverifikasian tiap opsi.", "Opsi 'seru', 'pasti', dan 'terbaik' mengandung penilaian/opini.", "Keberadaan koleksi perpustakaan dapat dibuktikan secara objektif."], materi: "Fakta dapat diuji kebenarannya; opini memuat nilai, asumsi, atau prediksi." },
+      { id: 3, topic: "Teks Informasi", q: "Dalam paragraf induktif, letak kalimat utama berada di...", opts: ["Awal paragraf", "Akhir paragraf", "Tengah paragraf", "Seluruh kalimat"], ans: 1, steps: ["Ingat pola alur paragraf: deduktif (umum → khusus) dan induktif (khusus → umum).", "Pada paragraf induktif, rincian muncul dulu lalu disimpulkan di akhir."], materi: "Paragraf induktif menempatkan simpulan/gagasan utama di kalimat penutup." },
+      { id: 4, topic: "Teks Informasi", q: "Teks laporan hasil observasi bertujuan utama untuk...", opts: ["Membujuk pembaca membeli produk", "Menggambarkan objek secara objektif berdasarkan pengamatan", "Menghibur pembaca dengan kisah imajinatif", "Mempertentangkan dua pendapat politik"], ans: 1, steps: ["Kenali fungsi sosial teks LHO: menyampaikan informasi faktual hasil pengamatan.", "Bedakan dari teks persuasi (membujuk) dan cerpen (hiburan)."], materi: "LHO bersifat informatif, sistematis, dan bebas dari opini pribadi yang berlebihan." },
+      { id: 5, topic: "Teks Informasi", q: "Simpulan yang tepat dari teks tentang penghematan air saat musim kemarau adalah...", opts: ["Musim kemarau selalu menyebabkan banjir bandang.", "Menjaga penggunaan air sejak dini membantu mencegah krisis saat kemarau.", "Tanaman tidak membutuhkan air ketika cuaca panas.", "Sumur resapan hanya berguna di daerah pegunungan."], ans: 1, steps: ["Cari pernyataan yang menyatukan isu (kemarau) dan tindakan (hemat air).", "Singkirkan opsi yang bertentangan dengan logika atau terlalu sempit."], materi: "Simpulan yang baik harus relevan dengan premis dan tidak melebar." },
+      { id: 6, topic: "Teks Informasi", q: "Kata 'efisien' dalam konteks pengelolaan waktu belajar paling dekat maknanya dengan...", opts: ["Bertele-tele", "Tepat guna dan hemat energi/waktu", "Mahal biayanya", "Sulit dipahami"], ans: 1, steps: ["Baca konteks: pengelolaan waktu belajar.", "Efisien merujuk pada hasil maksimal dengan usaha/waktu seminimal mungkin."], materi: "Makna kata ditentukan oleh konteks kalimat tempat kata itu dipakai." },
+      { id: 7, topic: "Teks Informasi", q: "Bagian teks eksplanasi yang berisi uraian 'bagaimana' dan 'mengapa' suatu fenomena terjadi disebut...", opts: ["Pernyataan umum", "Deretan penjelas", "Orientasi", "Koda"], ans: 1, steps: ["Ingat struktur teks eksplanasi: pernyataan umum, deretan penjelas, dan interpretasi/penutup.", "Proses sebab-akibat diuraikan pada deretan penjelas."], materi: "Deretan penjelas adalah inti mekanisme terjadinya fenomena pada teks eksplanasi." },
+      { id: 8, topic: "Teks Informasi", q: "Kalimat yang menunjukkan hubungan sebab-akibat adalah...", opts: ["Ia rajin berlatih, sedangkan adiknya gemar melukis.", "Curah hujan tinggi memicu luapan sungai di hilir.", "Selain menulis puisi, ia juga bermain gitar.", "Buku itu diletakkan di atas meja belajar."], ans: 1, steps: ["Cek relasi antarbagian kalimat.", "Curah hujan tinggi (sebab) → luapan sungai (akibat)."], materi: "Konjungsi/verba kausalitas menandai pemicu dan dampak." },
+      { id: 9, topic: "Teks Informasi", q: "Tujuan utama teks prosedur adalah...", opts: ["Menceritakan pengalaman masa kecil", "Memberikan langkah-langkah sistematis melakukan sesuatu", "Mengkritik kebijakan publik", "Membandingkan dua tokoh sejarah"], ans: 1, steps: ["Identifikasi ciri teks prosedur: urutan langkah, imperatif/anjuran, dan kriteria hasil."], materi: "Teks prosedur memandu pembaca mencapai hasil tertentu secara berurut." },
+      { id: 10, topic: "Teks Informasi", q: "Informasi tersirat dalam teks artinya informasi yang...", opts: ["Tertulis jelas dengan angka statistik", "Harus disimpulkan dari petunjuk kalimat dalam teks", "Berasal dari catatan kaki kamus", "Selalu berupa judul berita"], ans: 1, steps: ["Bedakan tersurat (eksplisit) dan tersirat (implisit).", "Informasi tersirat menuntut pembaca menghubungkan petunjuk antarbaris."], materi: "Soal informasi tersirat menguji kemampuan inferensi berbasis bukti teks." },
+      { id: 11, topic: "Teks Sastra", q: "Majas pada kalimat 'Langkahnya berat menapaki tangga setelah pengumuman itu' menggambarkan...", opts: ["Kaki tokoh bertambah massanya secara fisik", "Perasaan sedih atau terbebani secara emosional", "Tangga yang rusak parah", "Tokoh sedang membawa karung beras"], ans: 1, steps: ["Tangkap nuansa emosional setelah menerima pengumuman.", "'Langkah berat' adalah kiasan untuk rasa kecewa/tertekan."], materi: "Dalam sastra, deskripsi fisik sering memantulkan kondisi batin tokoh." },
+      { id: 12, topic: "Teks Sastra", q: "Amanat cerita sebaiknya dirumuskan dengan...", opts: ["Menyebutkan nama lengkap tokoh utama", "Kalimat nilai moral yang berlaku umum", "Menyalin satu dialog terpanjang", "Menambahkan akhir cerita baru"], ans: 1, steps: ["Pisahkan alur plot dari pesan moral.", "Amanat berupa pelajaran hidup yang dapat diterapkan pembaca."], materi: "Amanat bersifat universal dan tidak terikat detail nama tokoh." },
+      { id: 13, topic: "Teks Sastra", q: "Sudut pandang orang ketiga serba tahu ditandai dengan...", opts: ["Penggunaan kata ganti 'aku' sebagai pelaku utama", "Narator mengetahui pikiran dan perasaan semua tokoh", "Hanya memakai dialog tanpa narasi", "Penulis menyapa pembaca secara langsung"], ans: 1, steps: ["Bedakan orang pertama ('aku'), terbatas (fokus satu tokoh), dan serba tahu (akses semua tokoh)."], materi: "Sudut pandang menentukan batas informasi yang dapat dijangkau pembaca." },
+      { id: 14, topic: "Teks Sastra", q: "Latar suasana dalam kutipan 'Lampu padam, hujan mengguyur atap seng, dan napasnya memburu' adalah...", opts: ["Ceria dan penuh tawa", "Tegang dan mencekam", "Tenang dan romantis", "Lucu dan jenaka"], ans: 1, steps: ["Gabungkan petunjuk sensorik: gelap, hujan deras, napas memburu.", "Ketiganya membangun nuansa tegang/khawatir."], materi: "Latar suasana terbentuk dari gabungan detail ruang, waktu, dan reaksi tokoh." },
+      { id: 15, topic: "Teks Sastra", q: "Konflik batin terjadi ketika tokoh...", opts: ["Berdebat keras dengan tetangga", "Bimbang menentukan pilihan antara dua prinsip", "Terjebak macet di jalan raya", "Kalah dalam lomba lari"], ans: 1, steps: ["Bedakan konflik fisik/sosial (luar tokoh) dan konflik batin (di dalam pikiran tokoh)."], materi: "Konflik batin berpusat pada dilema nilai, takut, atau tanggung jawab." },
+      { id: 16, topic: "Teks Sastra", q: "Ungkapan 'buah tangan' dalam kalimat 'Paman membawa buah tangan dari Yogyakarta' berarti...", opts: ["Buah yang dipetik sendiri", "Oleh-oleh", "Hasil panen kebun", "Hadiah lomba"], ans: 1, steps: ["Kenali idiom bahasa Indonesia: 'buah tangan' = oleh-oleh."], materi: "Idiom memiliki makna gabungan yang berbeda dari arti harfiah tiap katanya." },
+      { id: 17, topic: "Teks Sastra", q: "Majas personifikasi tampak pada kalimat...", opts: ["Wajahnya pucat pasi seperti kapas", "Mentari pagi menyapa halaman sekolah", "Suaranya menggelegar membelah langit", "Ia adalah bintang di kelasnya"], ans: 1, steps: ["Cek opsi yang memberi sifat manusia pada benda/alam.", "'Mentari menyapa' = personifikasi."], materi: "Personifikasi: simile (seperti), hiperbola (membelah langit), metafora (bintang)." },
+      { id: 18, topic: "Teks Sastra", q: "Ciri utama teks fabel adalah...", opts: ["Tokoh hewan berperilaku dan berbicara seperti manusia", "Berisi data sensus penduduk", "Menggunakan bahasa hukum yang kaku", "Selalu berbentuk surat resmi"], ans: 0, steps: ["Identifikasi genre: fabel memakai tokoh binatang sebagai alegori kehidupan manusia."], materi: "Fabel memadukan dunia satwa dengan pesan moral." },
+      { id: 19, topic: "Teks Sastra", q: "Watak tokoh yang rela membagi bekalnya kepada teman yang lupa membawa makan siang menunjukkan sifat...", opts: ["Individualistis", "Dermawan dan peduli", "Sombong", "Acuh tak acuh"], ans: 1, steps: ["Simpulkan karakter dari tindakan nyata tokoh dalam cerita."], materi: "Penokohan dramatik terbaca dari perbuatan dan dialog tokoh." },
+      { id: 20, topic: "Teks Sastra", q: "Dalam puisi, pengulangan bunyi vokal atau konsonan untuk menciptakan irama disebut...", opts: ["Rima", "Sinopsis", "Footnotes", "Alur"], ans: 0, steps: ["Cocokkan definisi unsur bunyi puisi dengan istilahnya: rima."], materi: "Rima memperkuat musikalitas dan penekanan makna dalam puisi." },
+      { id: 21, topic: "Kebahasaan", q: "Penulisan kata baku yang tepat adalah...", opts: ["Apotek", "Apotik", "Praktek", "Resiko"], ans: 0, steps: ["Cek KBBI/EYD: bentuk baku adalah 'apotek', 'praktik', dan 'risiko'."], materi: "Kata serapan mengikuti kaidah pembakuan KBBI, bukan selalu ejaan lama." },
+      { id: 22, topic: "Kebahasaan", q: "Kalimat efektif yang tepat adalah...", opts: ["Para hadirin sekalian dimohon berdiri.", "Hadirin dimohon berdiri.", "Para tamu-tamu undangan sudah tiba.", "Saling kunjung-mengunjungi mempererat silaturahmi."], ans: 1, steps: ["Hapus kata jamak ganda ('para' + 'hadirin' + 'sekalian').", "Opsi B singkat, jelas, dan gramatikal."], materi: "Keefektifan kalimat menghindari pleonasme dan kerancuan struktur." },
+      { id: 23, topic: "Kebahasaan", q: "Konjungsi antarkalimat yang tepat untuk menyatakan pertentangan adalah...", opts: ["Oleh karena itu", "Namun", "Selain itu", "Dengan demikian"], ans: 1, steps: ["Sesuaikan fungsi konjungsi dengan arah logika kalimat.", "'Namun' menyatakan kontras/pertentangan."], materi: "Konjungsi antarkalimat diawali huruf kapital dan diikuti tanda koma." },
+      { id: 24, topic: "Kebahasaan", q: "Penggunaan huruf kapital yang benar terdapat pada...", opts: ["Kami akan berkunjung ke pulau Jawa.", "Ia tinggal di jalan Merdeka nomor 10.", "Bahasa indonesia dipelajari di sekolah.", "Rapat diadakan pada hari senin."], ans: 1, steps: ["Nama diri geografi/jalan memakai kapital pada unsur namanya ('Jalan Merdeka').", "'pulau Jawa', 'indonesia', dan 'senin' pada opsi lain salah kapitalisasi."], materi: "Huruf kapital dipakai pada awal kalimat, nama diri, dan unsur spesifik geografi." },
+      { id: 25, topic: "Kebahasaan", q: "Imbuhan meN- + sapu yang luluh dengan tepat menjadi...", opts: ["Mesapu", "Menyapu", "Mensapu", "Memnyapu"], ans: 1, steps: ["Fonem /s/ pada kata dasar 'sapu' luluh menjadi 'ny' ketika mendapat awalan meN-."], materi: "Peluluhan bunyi terjadi pada k, t, s, p tertentu saat diikuti meN- + vokal." },
+      { id: 26, topic: "Kebahasaan", q: "Tanda koma yang tepat digunakan pada kalimat...", opts: ["Rina membeli buku, pensil dan penghapus.", "Meskipun hujan, latihan tetap berjalan.", "Dia belajar keras, agar lulus ujian.", "Ibu memasak di dapur, dan ayah membaca koran."], ans: 1, steps: ["Anak kalimat ('Meskipun hujan') di awal kalimat dipisahkan koma dari induk kalimat."], materi: "Koma dipakai setelah klausa keterangan yang mendahului induk kalimat." },
+      { id: 27, topic: "Kebahasaan", q: "Kata 'ringan' dalam 'tugas ringan' dan 'luka ringan' memiliki hubungan makna...", opts: ["Homonim", "Polisemi", "Antonim", "Sinonim mutlak"], ans: 1, steps: ["Satu bentuk kata ('ringan') memiliki beberapa makna terkait (tidak berat, tidak parah)."], materi: "Polisemi adalah satu kata dengan makna ganda yang masih beririsan." },
+      { id: 28, topic: "Kebahasaan", q: "Bentuk tidak baku pada kalimat 'Tim teknis sedang menganalisa data' dapat diperbaiki menjadi...", opts: ["menganalisis", "menganalisaikan", "teranalisa", "dianalisakan"], ans: 0, steps: ["Kata dasar bakunya adalah 'analisis', sehingga bentuk verba aktifnya 'menganalisis'."], materi: "Hindari mencampur akhiran asing (-isa) dengan imbuhan Indonesia." },
+      { id: 29, topic: "Kebahasaan", q: "Kalimat majemuk setara sejalan ditandai oleh konjungsi...", opts: ["Melainkan", "Sedangkan", "Serta", "Walaupun"], ans: 2, steps: ["'Dan' serta 'serta' menghubungkan unsur setara yang saling melengkapi."], materi: "Konjungsi koordinatif menghubungkan klausa/unsur dengan kedudukan setara." },
+      { id: 30, topic: "Kebahasaan", q: "Perbaikan tanda baca yang tepat untuk kalimat langsung adalah...", opts: ["'Besok kita ujian' kata Rudi.", "'Besok kita ujian,' kata Rudi.", "Besok kita ujian, 'kata Rudi.'", "'Besok kita ujian'. kata Rudi."], ans: 1, steps: ["Kutipan langsung yang diikuti pengantar di akhir memakai koma di dalam tanda petik."], materi: "Tanda baca penutup kalimat langsung berada di dalam tanda kutip." }
+    ];
+
+    let state = {};
+    try { state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch { state = {}; }
+    let activeTopic = "ALL";
+    let activeView = "all";
+    let examplesVisible = true;
+
+    const gateEl = document.getElementById("accessGate");
+    const appSections = [...document.querySelectorAll(".wrap > :not(#accessGate)")];
+    const codeInput = document.getElementById("codeInput");
+    const unlockBtn = document.getElementById("unlockBtn");
+    const gateErr = document.getElementById("gateErr");
+
+    const quizListEl = document.getElementById("quizList");
+    const filterInfoEl = document.getElementById("filterInfo");
+    const waLinkEl = document.getElementById("waLink");
+
+    function normalizeCode(raw) {
+      const clean = (raw || "").trim().toUpperCase();
+      if (!clean) return "";
+      return clean.startsWith("BIND-") ? clean : "BIND-" + clean;
+    }
+
+    function setLocked(locked) {
+      gateEl.style.display = locked ? "block" : "none";
+      appSections.forEach(el => {
+        el.style.display = locked ? "none" : "";
+      });
+      if (!locked) applyView();
+    }
+
+    function checkSavedAuth() {
+      try {
+        const saved = normalizeCode(localStorage.getItem(AUTH_KEY) || "");
+        return VALID_CODES.has(saved);
+      } catch {
+        return false;
+      }
+    }
+
+    function save() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+    }
+
+    function updateStats() {
+      const answered = QUESTIONS.filter(q => typeof state[q.id] === "number").length;
+      const correct = QUESTIONS.filter(q => state[q.id] === q.ans).length;
+      const score = Math.round((correct / QUESTIONS.length) * 100);
+      document.getElementById("statAnswered").textContent = `${answered} / ${QUESTIONS.length}`;
+      document.getElementById("statCorrect").textContent = String(correct);
+      document.getElementById("statScore").textContent = `${score}%`;
+
+      const msg = encodeURIComponent(
+        `Halo, saya sudah latihan TKA B. Indo 2027 (progres ${answered}/30, benar ${correct}). Mau tanya pembahasan/paket lanjutannya.`
+      );
+      waLinkEl.href = `https://wa.me/${WA_NUMBER}?text=${msg}`;
+    }
+
+    function renderQuiz() {
+      const list = activeTopic === "ALL" ? QUESTIONS : QUESTIONS.filter(q => q.topic === activeTopic);
+      filterInfoEl.textContent = `Menampilkan ${list.length} soal (${activeTopic === "ALL" ? "semua topik" : activeTopic})`;
+      quizListEl.innerHTML = "";
+
+      list.forEach(item => {
+        const picked = state[item.id];
+        const hasPicked = typeof picked === "number";
+
+        const card = document.createElement("div");
+        card.className = "card";
+
+        const meta = document.createElement("div");
+        meta.className = "q-meta";
+        meta.innerHTML = `<span>Soal #${item.id}</span><span class="topic-tag">${item.topic}</span>`;
+        card.appendChild(meta);
+
+        const qEl = document.createElement("p");
+        qEl.className = "q-title";
+        qEl.textContent = item.q;
+        card.appendChild(qEl);
+
+        const optsEl = document.createElement("div");
+        optsEl.className = "opts";
+
+        item.opts.forEach((optText, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "opt";
+          if (hasPicked && idx === picked) {
+            btn.classList.add(idx === item.ans ? "picked-ok" : "picked-bad");
+          }
+          const letter = String.fromCharCode(65 + idx);
+          btn.textContent = `${letter}. ${optText}`;
+          btn.addEventListener("click", () => {
+            state[item.id] = idx;
+            save();
+            updateStats();
+            renderQuiz();
+          });
+          optsEl.appendChild(btn);
+        });
+
+        card.appendChild(optsEl);
+
+        const exp = document.createElement("div");
+        exp.className = "explain" + (hasPicked ? " show" : "");
+        if (hasPicked) {
+          const ok = picked === item.ans;
+          const ansLetter = String.fromCharCode(65 + item.ans);
+          const pickedLetter = String.fromCharCode(65 + picked);
+          const stepsHtml = item.steps.map(s => `<li>${s}</li>`).join("");
+          exp.innerHTML = `
+            <div class="head">
+              <span class="${ok ? "ok" : "bad"}">${ok ? "Benar!" : `Kurang tepat (kamu pilih ${pickedLetter}).`}</span>
+              Jawaban yang benar: <b>${ansLetter}</b>.
+            </div>
+            <ol>${stepsHtml}</ol>
+            <div class="materi-note"><b>Catatan materi:</b> ${item.materi}</div>
+          `;
+        }
+        card.appendChild(exp);
+
+        quizListEl.appendChild(card);
+      });
+    }
+
+    function applyView() {
+      const m = document.getElementById("materiSection");
+      const s = document.getElementById("soalSection");
+      m.classList.toggle("hidden", activeView === "soal");
+      s.classList.toggle("hidden", activeView === "materi");
+      document.querySelectorAll(".tab[data-view]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.view === activeView);
+      });
+    }
+
+    function tryUnlock() {
+      const val = normalizeCode(codeInput.value);
+      if (VALID_CODES.has(val)) {
+        try { localStorage.setItem(AUTH_KEY, val); } catch {}
+        gateErr.style.display = "none";
+        setLocked(false);
+      } else {
+        gateErr.textContent = "Kode tidak valid atau sudah dicabut.";
+        gateErr.style.display = "block";
+      }
+    }
+
+    unlockBtn.addEventListener("click", tryUnlock);
+    codeInput.addEventListener("keydown", e => {
+      if (e.key === "Enter") tryUnlock();
+    });
+
+    document.getElementById("toggleAllExBtn").addEventListener("click", () => {
+      examplesVisible = !examplesVisible;
+      document.querySelectorAll(".ex-toggle").forEach(el => el.classList.toggle("hidden", !examplesVisible));
+    });
+
+    document.querySelectorAll(".tab[data-view]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeView = btn.dataset.view;
+        applyView();
+      });
+    });
+
+    document.querySelectorAll(".chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        activeTopic = chip.dataset.topic;
+        document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c === chip));
+        renderQuiz();
+      });
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      state = {};
+      save();
+      updateStats();
+      renderQuiz();
+    });
+
+    updateStats();
+    renderQuiz();
+    setLocked(!checkSavedAuth());
+  </script>
+</body>
+</html>
